@@ -1,0 +1,16 @@
+venv/
+
+*.pyc
+*.pyo
+__pycache__/
+
+.vscode/
+.idea/
+
+*.log
+
+*.swp
+
+resources/output.txt
+
+charImg/
